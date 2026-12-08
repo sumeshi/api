@@ -389,26 +389,26 @@ OSSとかで該当バージョンのソースコードが読めるのであれ�
 
 どうしようかなあと思っていたのだが、せっかくなので上記を満たすツールを作った。
 
-シンプルなCSV/JSONログビューアーとしてデザインし、Triviumと名付けた。
+https://github.com/sumeshi/trivium
+
+シンプルなCSV/JSONログビューアーとしてデザインし、**Trivium** と名付けた。
 
 ラテン語で三叉路（tri=3, via=道）を意味し、英語の `trivial（ありふれた、些細な）` の語源でもあるらしい。ログ調査のような些末事にはぴったりな名前だと思う。
 
-![[Pasted image 20261209070920.png]]
+![trivium](https://github.com/user-attachments/assets/c6263b7c-3e9c-4b37-92ad-c547f835d699)
 
 気になるワードで検索したり、周辺イベントを見たりしながら、これあやしいなと思ったらフラグを付けて整理していけばよい。
 
-![[Pasted image 20261209071323.png]]
+![trivium-grouping](https://github.com/user-attachments/assets/ff538882-9c35-4198-97ad-38d48e4c3f16)
 
 特定のカラムでグルーピングして値の傾向を見たり、フィルタ条件にしたりすることもできる。
 
-![[Pasted image 20261209071231.png]]
+![trivium-timeline](https://github.com/user-attachments/assets/b6849aeb-6536-4b3a-995a-75b99354c3ac)
 
 ある程度怪しいイベントにフラグをつけたら、全体を俯瞰してみたり、怪しい時刻付近を重点的に見ればよい。
 
 ある程度使えるレベルになったので、実際にログ調査に使いながら改善している。  
 開発途中だけど、よければ触ってみてください。
-
-[https://github.com/sumeshi/trivium](https://github.com/sumeshi/trivium)
 
 ## おわりに
 
