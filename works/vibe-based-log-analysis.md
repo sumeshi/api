@@ -26,7 +26,8 @@
 ログとひとくちにいっても色々ある。  
 上記はApache HTTP Serverのアクセスログの例で、「何時にこのIPアドレスからここにアクセスがありましたよ」といったことを記録している。
 
-他に代表的なものとしては、Windowsなら [イベントログ](https://learn.microsoft.com/en-us/windows/win32/wes/windows-event-log)、Linuxなら [Audit](https://wiki.archlinux.org/title/Audit_framework) とかかな。あとは通信機器とかEDR製品のログなんかもあればあるだけ見る。
+他に代表的なものとしては、Windowsなら [イベントログ](https://learn.microsoft.com/en-us/windows/win32/wes/windows-event-log)、Linuxなら [Audit](https://wiki.archlinux.org/title/Audit_framework) とかかな。  
+あとは通信機器とかEDR製品のログなんかもあればあるだけ見る。
 
 
 ## ログ調査はつらいよ
@@ -219,7 +220,8 @@ type=PATH msg=audit(1796096096.123:842): item=0 name="config.ini"
 192.0.2.12 - - [02/Dec/2026:09:15:00 +0900] "GET / HTTP/1.1" 200 4521
 ```
 
-これをいい感じにソートする場合、次のようなコマンドが必要になる。が、そんなことをフォーマットが変わるごとにやるなんていうのは現実的ではない。
+これをいい感じにソートする場合、次のようなコマンドが必要になる。  
+が、そんなことをフォーマットが変わるごとにやるなんていうのは現実的ではない。
 
 ```bash
 LC_ALL=C sort -k4.9b,4.12bn -k4.5b,4.7bM -k4.2b,4.3bn -k4.14b,4.21b proxy.log
